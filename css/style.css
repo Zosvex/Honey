@@ -1,0 +1,539 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Montserrat';
+    font-weight: 600;
+    background-color: #fff;
+}
+
+main {
+    flex-grow: 1;
+}
+
+.container {
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+}
+
+
+/* Меню */
+.header {
+    padding: 25px 0;
+}
+
+.header-menu .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: block;
+}
+
+.nav-menu ul {
+    display: flex;
+    gap: 80px;
+    list-style: none;
+}
+
+.nav-menu a {
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #FFA638;
+}
+
+/* Баннер */
+.banner .container {
+    max-width: 1500px;
+}
+
+.banner-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 865px;
+    padding: 107px 75px;
+    border-radius: 30px;
+    background: url("../images/background.png");
+    overflow: hidden;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.banner-content {
+    width: 58%;
+    max-width: 650px;
+}
+
+.banner-title {
+    font-size: 100px;
+    font-weight: bold;
+    color: #000;
+}
+
+.banner-middle {
+    display: flex;
+    align-items: center;
+    margin: 55px 0;
+    gap: 25px;
+}
+
+.banner-bee {
+    max-height: 130px;
+}
+
+
+.banner-buttons {
+    display: flex;
+    gap: 35px;
+    margin-top: 95px;
+}
+
+.btn {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn-primary {
+    width: 260px;
+    background: #000;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #7e4504;
+}
+
+.btn-secondary {
+    width: 211px;
+    border: 2px solid #000;
+    color: #000;
+}
+
+.btn-secondary:hover {
+    background: #000;
+    color: #fff;
+}
+
+.banner-image {
+    width: auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.banner-image img {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+}
+
+/* Купить мёд */
+.buy {
+    padding-top: 75px;
+    padding-bottom: 140px;
+}
+
+h2{
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.nav-menu-buy {
+    margin-top: 55px;
+}
+
+.nav-menu-buy ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.nav-menu-buy a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #000;
+}
+
+/* Преемущества */
+
+.advantages {
+    padding-bottom: 75px;
+}
+
+.advantages__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.advantages__image img {
+    display: block;
+    width: 740px;
+    height: auto;
+}
+
+.advantages__content {
+    width: 548px;
+    display: flex;
+    flex-direction: column;
+}
+
+.advantages__title {
+    margin-bottom: 30px;
+    line-height: 145%;
+}
+
+.advantages__text {
+    margin-bottom: 50px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 160%;
+}
+
+.advantages__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 190px;
+    height: 60px;
+    background: #E58311;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    transition: .3s;
+}
+
+.advantages__btn:hover {
+    background: #7e4504;
+}
+
+/* продукт */
+
+.products {
+    padding: 25px 0 70px;
+}
+
+.products__title {
+    margin-bottom: 55px;
+}
+
+.products__slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.products__cards {
+    display: flex;
+    gap: 30px;
+}
+
+.product-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 576px;
+    height: 305px;
+    padding: 30px 45px;
+    background: #e5821107;
+}
+
+.product-card__content {
+    position: relative;
+    width: 300px;
+}
+
+h3{
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.product-card__title {
+    margin-bottom: 20px;
+}
+
+.product-card__text {
+    margin-bottom: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 160%;
+}
+
+.product-card__btn {
+    width: 130px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #E58211;
+    color: #E58211;
+    font-size: 18px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.product-card__btn:hover {
+    background: #e68600;
+    color: #fff;
+}
+
+.product-card__img1 {
+    width: 230px;
+    height: auto;
+}
+
+.product-card__img2 {
+    width: 100px;
+    height: auto;
+}
+
+.products__slider {
+    position: relative;
+}
+
+.products__arrow {
+    position: absolute;
+    top: 50%;
+    width: 50px;
+    height: 50px;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.products__arrow--prev {
+    left: 0;
+    background-image: url("/images/arrow1.svg");
+}
+
+.products__arrow--next {
+    right: 0;
+    background-image: url("/images/arrow2.svg");
+}
+
+/* Отзывы */
+
+.reviews {
+    padding-bottom: 140px;
+}
+
+.reviews__title {
+    margin-bottom: 55px;
+}
+
+.reviews__slider {
+    position: relative;
+}
+
+.reviews__cards {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.review-card {
+    width: 548px;
+    min-height: 272px;
+    padding: 65px 30px;
+    background: #F4F4F4;
+}
+
+.review-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.review-card__name {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.review-card__rating {
+    font-size: 18px;
+    color: #E58211;
+    letter-spacing: 2px;
+}
+
+.review-card__text {
+    max-width: 483px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 160%;
+}
+
+.reviews__arrow {
+    position: absolute;
+    top: 50%;
+    width: 50px;
+    height: 50px;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.reviews__arrow--prev {
+    left: 0;
+    background-image: url("/images/arrow1.svg");
+}
+
+.reviews__arrow--next {
+    right: 0;
+    background-image: url("/images/arrow2.svg");
+}
+
+/* заказ */
+
+.order {
+    padding-bottom: 140px;
+}
+
+.order__title {
+    margin-bottom: 30px;
+}
+
+.order__subtitle {
+    margin-bottom: 60px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 160%;
+}
+
+.order__form {
+    display: flex;
+    flex-direction: column;
+}
+
+.order__input {
+    width: 533px;
+    height: 50px;
+    padding: 0 30px;
+    border: 1.5px solid #000000;
+    background: transparent;
+    font-size: 18px;
+    color: #000;
+}
+
+.order__input:first-child {
+    margin-bottom: 40px;
+}
+
+.order__input:last-of-type {
+    margin-bottom: 80px;
+}
+
+.order__btn {
+    width: 210px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E58211;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* подвал */
+.footer {
+    background: linear-gradient(
+        90deg,
+        #FF9D2D 0%,
+        #FFD877 100%
+    );
+}
+
+.footer .container {
+    height: 137px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer__left {
+    display: flex;
+    align-items: center;
+}
+
+.footer__logo {
+    margin-right: 40px;
+}
+
+.footer__text {
+    max-width: 290px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 160%;
+}
+
+.footer__socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer__social {
+    color: #000;
+    font-size: 30px;
+    transition: .3s;
+}
+
+.footer__social:hover {
+    color: #fff;
+}
+
+/* бургер */
+.burger {
+    display: none;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.burger img {
+    width: 35px;
+    height: 35px;
+}
+

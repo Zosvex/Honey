@@ -1,0 +1,652 @@
+
+@media (max-width: 1400px) {
+
+    .container {
+        max-width: 1200px;
+        padding: 0 20px;
+    }
+
+    .banner-wrapper {
+        padding: 80px 50px;
+        min-height: 700px;
+    }
+
+    .banner-title {
+        font-size: 80px;
+    }
+
+    .banner-image img {
+        max-width: 500px;
+    }
+
+    .advantages__image img {
+        width: 600px;
+    }
+
+    .advantages__content {
+        width: 500px;
+    }
+
+    .products__cards {
+        gap: 20px;
+    }
+
+    .product-card {
+        width: 520px;
+        padding: 25px;
+    }
+
+    .review-card {
+        width: 500px;
+    }
+
+    .reviews__cards {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 1200px) {
+
+    .container {
+        max-width: 100%;
+        padding: 0 40px;
+    }
+
+    .nav-menu ul {
+        gap: 40px;
+    }
+
+    .banner-wrapper {
+        min-height: auto;
+        padding: 60px 40px;
+    }
+
+    .banner-title {
+        font-size: 65px;
+    }
+
+    .banner-middle {
+        margin: 30px 0;
+    }
+
+    .banner-bee {
+        max-height: 90px;
+    }
+
+    .banner-buttons {
+        margin-top: 50px;
+        gap: 20px;
+    }
+
+    .banner-image img {
+        max-width: 420px;
+    }
+
+ .nav-menu-buy ul {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Преимущества */
+    .advantages__wrapper {
+        gap: 40px;
+    }
+
+    .advantages__image img {
+        width: 500px;
+    }
+
+    .advantages__content {
+        width: 100%;
+    }
+
+    .advantages__title {
+        font-size: 36px;
+    }
+
+    .advantages__text {
+        font-size: 18px;
+    }
+
+    /* Продукция */
+    .products__cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+.reviews__cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .review-card {
+        width: 100%;
+        max-width: 700px;
+        min-height: auto;
+    }
+
+    .review-card {
+        width: 48%;
+        min-height: auto;
+        padding: 40px 25px;
+    }
+
+    .review-card__name {
+        font-size: 24px;
+    }
+
+    .order__input {
+        width: 100%;
+        max-width: 533px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    h2 {
+        text-align: left;
+        font-size: 38px;
+    }
+
+    .banner-image {
+        display: none;
+    }
+
+    .banner-wrapper {
+        min-height: auto;
+        padding: 60px 40px;
+    }
+
+    .banner-content {
+        width: 100%;
+        max-width: 100%;
+        position: relative;
+    }
+
+    .banner-title {
+        font-size: 60px;
+        line-height: 1.1;
+    }
+
+    .banner-middle {
+        margin: 20px 0;
+    }
+
+    .banner-bee {
+        max-height: 70px;
+    }
+
+    .banner-buttons {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 0;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 220px;
+    }
+
+    .nav-menu-buy ul {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .nav-menu-buy li img {
+        max-width: 120px;
+    }
+
+    .advantages__image img {
+        width: 100%;
+    }
+
+    .advantages__content {
+        width: 100%;
+    }
+
+    .advantages__title {
+        font-size: 32px;
+    }
+
+    .advantages__text {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .products__slider {
+        padding: 0 70px;
+    }
+
+    .products__arrow {
+        display: block;
+    }
+
+    .products__arrow--prev {
+        left: 0;
+    }
+
+    .products__arrow--next {
+        right: 0;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 700px;
+    }
+
+    .reviews__slider {
+        padding: 0 70px;
+    }
+
+    .reviews__cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .review-card {
+        width: 100%;
+        max-width: 700px;
+    }
+
+    .reviews__arrow {
+        display: block;
+    }
+
+    .reviews__arrow--prev {
+        left: 0;
+    }
+
+    .reviews__arrow--next {
+        right: 0;
+    }
+
+    .order__input {
+        width: 100%;
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .header-menu .container {
+        position: relative;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        display: none;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .menu-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    .banner-bee {
+        display: none;
+    }
+
+    .banner-title {
+        font-size: 38px;
+    }
+
+     .banner-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        padding: 50px 20px;
+    }
+
+    .banner-content {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .banner-title {
+        text-align: left;
+    }
+
+    .banner-buttons {
+        align-items: flex-start; 
+        justify-content: flex-start;
+    }
+
+    .nav-menu-buy ul {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-menu-buy li {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+    }
+
+    .advantages__wrapper {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .advantages__image {
+        order: 2;
+        width: 45%;
+    }
+
+    .advantages__content {
+        order: 1;
+        width: 55%;
+        text-align: left;
+    }
+
+    .advantages__title {
+        font-size: 28px;
+    }
+
+    .advantages__text {
+        font-size: 16px;
+    }
+
+    .advantages__btn {
+        width: 170px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    h2 {
+        font-size: 28px;
+        text-align: left;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .nav-menu-buy ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .advantages__wrapper {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .advantages__image,
+    .advantages__content {
+        width: 100%;
+    }
+
+    .advantages__image {
+        order: -1;
+    }
+
+    .product-card {
+        flex-direction: column;
+        text-align: left;
+        height: auto;
+        padding: 20px;
+    }
+
+    .product-card__btn {
+        width: 100%;   
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .product-card__img1,
+    .product-card__img2 {
+        margin-top: 15px;
+    }
+
+    .review-card {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .order__title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 320px) {
+
+    html, body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 0 10px;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 22px;
+        text-align: left;
+        margin-bottom: 15px;
+    }
+
+    section {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .banner {
+        display: none;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav-menu a {
+        font-size: 13px;
+    }
+
+    .buy {
+        padding-top: 25px;
+        padding-bottom: 40px;
+    }
+
+    .nav-menu-buy ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .nav-menu-buy li {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .advantages {
+        padding-bottom: 30px;
+    }
+
+    .advantages__wrapper {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .advantages__content,
+    .advantages__image {
+        width: 100%;
+    }
+
+    .advantages__title {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .advantages__text {
+        font-size: 14px;
+        margin-bottom: 15px;
+        line-height: 150%;
+    }
+
+    .advantages__btn {
+        width: 100%;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .products {
+        padding: 15px 0 30px;
+    }
+
+    .products__cards {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .product-card {
+        width: 100%;
+        flex-direction: column;
+        padding: 15px;
+        height: auto;
+    }
+
+    .product-card__title {
+        font-size: 18px;
+    }
+
+    .product-card__text {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .product-card__btn {
+        width: 100%;
+        height: 42px;
+        font-size: 14px;
+    }
+
+    .product-card__img1,
+    .product-card__img2 {
+        max-width: 100%;
+        height: auto;
+        margin-top: 10px;
+    }
+
+    .products__arrow,
+    .reviews__arrow {
+        display: none;
+    }
+
+    .reviews {
+        padding-bottom: 30px;
+    }
+
+    .reviews__cards {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .review-card {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .review-card__name {
+        font-size: 18px;
+    }
+
+    .review-card__rating {
+        font-size: 14px;
+    }
+
+    .review-card__text {
+        font-size: 13px;
+        line-height: 150%;
+    }
+
+    .order {
+        padding-bottom: 30px;
+    }
+
+    .order__title {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .order__subtitle {
+        font-size: 14px;
+        margin-bottom: 15px;
+        line-height: 150%;
+    }
+
+    .order__form {
+        align-items: center;
+    }
+
+    .order__input {
+        width: 100%;
+        height: 45px;
+        font-size: 14px;
+        padding: 0 15px;
+        margin-bottom: 10px;
+    }
+
+    .order__btn {
+        width: 100%;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .footer .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .footer__text {
+        font-size: 12px;
+        line-height: 150%;
+    }
+
+    .footer__social {
+        font-size: 22px;
+    }
+}
